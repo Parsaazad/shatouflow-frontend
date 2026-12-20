@@ -1,0 +1,14 @@
+{
+  "name": "شاتوفلو",
+  "short_name": "SHATOU FLOW",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F3EEE8",
+  "theme_color": "#12181B",
+  "lang": "fa",
+  "dir": "rtl",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/brand/shatouflow-logo.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

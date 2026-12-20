@@ -1,0 +1,53 @@
+@font-face {
+  font-family: "IRANSans";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: local("IRANSans Light"), local("IRANSansX Light"), local("IRANSansXFaNum Light"),
+       url("/fonts/iransans/IRANSansXFaNum-Light.woff2") format("woff2"),
+       url("/fonts/iransans/IRANSansWeb_Light.woff") format("woff");
+}
+
+@font-face {
+  font-family: "IRANSans";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: local("IRANSans"), local("IRANSansX"), local("IRANSansXFaNum"), local("IRANSans Web"),
+       url("/fonts/iransans/IRANSansXFaNum-Regular.woff2") format("woff2"),
+       url("/fonts/iransans/IRANSansWeb.woff") format("woff");
+}
+
+@font-face {
+  font-family: "IRANSans";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: local("IRANSans Medium"), local("IRANSansX Medium"), local("IRANSansXFaNum Medium"),
+       url("/fonts/iransans/IRANSansXFaNum-Medium.woff2") format("woff2"),
+       url("/fonts/iransans/IRANSansWeb_Medium.woff") format("woff");
+}
+
+@font-face {
+  font-family: "IRANSans";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: local("IRANSans Bold"), local("IRANSansX Bold"), local("IRANSansXFaNum Bold"),
+       url("/fonts/iransans/IRANSansXFaNum-Bold.woff2") format("woff2"),
+       url("/fonts/iransans/IRANSansWeb_Bold.woff") format("woff");
+}
+
+@font-face {
+  font-family: "IRANSans";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: local("IRANSans Black"), local("IRANSansX ExtraBold"), local("IRANSansXFaNum ExtraBold"),
+       url("/fonts/iransans/IRANSansXFaNum-Bold.woff2") format("woff2"),
+       url("/fonts/iransans/IRANSansWeb_Bold.woff") format("woff");
+}
+
+html, body, button, input, textarea, select {
+  font-family: "IRANSans", Tahoma, "Segoe UI", sans-serif;
+}
